@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(30, 54%, 90%);
+  font-family: "Outfit", sans-serif;
+}
+
+.big {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  width: 100%;
+}
+.contenr {
+  max-width: 1440px;
+  min-width: 375px;
+  width: 100%;
+
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+}
+.img1 {
+  width: 100%;
+  border-radius: 15px;
+}
+.contenr > h1 {
+  padding: 10px 0 10px 0;
+  margin: 10px 0 5px 0;
+   font-family: "Young Serif", serif;
+  font-weight: 400;
+}
+.desc {
+  padding-bottom: 20px;
+  color: hsl(0, 0%, 50%);
+}
+
+.desc1 {
+  padding-bottom: 10px;
+  list-style-position: inside;
+  background-color: hsl(330, 100%, 98%);
+  border-radius: 10px;
+  padding: 15px;
+}
+.desc1 > ul {
+  padding: 5px 0;
+  color: hsl(0, 0%, 50%);
+  line-height: 1.6;
+}
+strong{
+  font-weight: 700;
+}
+.desc1 > h2 {
+  padding-bottom: 10px;
+  color: hsl(332, 51%, 32%);
+}
+
+.desc2 {
+  list-style-position: inside;
+  color: hsl(0, 0%, 50%);
+  padding-top: 15px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+.desc2 > h2 {
+  padding-bottom: 10px;
+}
+
+.desc3 {
+  list-style-position: inside;
+  color: hsl(0, 0%, 50%);
+  line-height: 1.8;
+}
+.desc3 ol li::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+}
+.desc4 {
+  color: hsl(0, 0%, 50%);
+}
+hr {
+  border: none;
+  height: 1px;
+  background-color: hsl(0, 0%, 80%);
+  margin: 15px 0;
+}
+.hh2 {
+  font-family: "Young Serif", serif;
+  color: hsl(14, 45%, 36%);
+}
+.desc4 p {
+  padding-bottom: 5px;
+}
+.desc4 div {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+.desc4 span:last-child {
+  font-weight: 700;
+  color: hsl(14, 45%, 36%);
+}
+.s {
+  padding-left: 10px;
+  margin-right: 190px;
+}
+.attribution {
+  margin-top: 30px;
+  padding: 15px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  background-color: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+}
+
+.attribution a {
+  color: #6366f1; 
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.attribution a:hover {
+  text-decoration: underline;
+}
